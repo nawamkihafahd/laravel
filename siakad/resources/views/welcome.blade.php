@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Home Page')
+@section('title', 'Dashboard Page')
 
 @section('content')
     <h1>Welcome to my website!</h1>

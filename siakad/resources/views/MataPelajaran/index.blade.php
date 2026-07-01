@@ -18,7 +18,6 @@
         @foreach($mataPelajarans as $mataPelajaran)
             <tr>
                 <td>{{ $mataPelajaran->nama_matpel }}</td>
-                <td>{{ $mataPelajaran->id_matpel }}</td>
                 <td>
                     <a href="{{ route('matapelajaran.show', $mataPelajaran->id_matpel) }}">View</a>
                     <a href="{{ route('matapelajaran.edit', $mataPelajaran->id_matpel) }}">Edit</a>

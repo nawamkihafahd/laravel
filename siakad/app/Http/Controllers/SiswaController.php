@@ -50,7 +50,7 @@ class SiswaController extends Controller
     public function show(Siswa $siswa)
     {
         //dd($siswa);
-        return compact('siswa');
+        //return compact('siswa');
         return view('siswa.edit', compact('siswa'));
     }
 
